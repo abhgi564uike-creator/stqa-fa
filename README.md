@@ -1,4 +1,3 @@
-# stqa-fa
 # ✅ Coursera Website Automation Testing using Selenium
 
 This project automates the testing of multiple key features of the **Coursera website** using **Selenium WebDriver (Python)**.  
@@ -42,24 +41,54 @@ It validates UI components, navigation, and functional elements like login, sign
 
 ---
 
-## 📸 Screenshots
-
-### ✅ Coursera Homepage used in Testing
-
-::contentReference[oaicite:0]{index=0}
-
-
-### ✅ Test Execution Output Screenshot
-
-::contentReference[oaicite:1]{index=1}
-
-
-(Add your own exact screenshots later by uploading to repo!)
-
----
-
 ## ▶️ How to Run the Tests
 
 ### ✅ Install required packages
 ```bash
 pip install selenium
+```
+
+### ✅ Download ChromeDriver
+Download ChromeDriver that matches your Chrome Version:  
+https://chromedriver.chromium.org/downloads
+
+Place `chromedriver.exe` inside project folder.
+
+---
+
+### ✅ Run the Test Suite
+```bash
+python finalTest.py
+```
+
+---
+
+## 📂 Project Structure
+```bash
+stqa_project/
+│── finalTest.py
+│── chromedriver.exe
+└── README.md
+```
+
+---
+
+## ✅ Output Interpretation
+- `ok` → Test Passed
+- `FAIL` → Element not found / navigation issue
+- `WARNING` → UI loaded but element hidden
+
+Future improvements:
+- Add explicit waits instead of sleep()
+- Improve element locators (XPath/CSS)
+- Handle dynamic elements & pop-ups
+
+---
+
+## 👨‍💻 Developer
+**Abhishek**  
+Automation Testing Project – STQA Subject ✅
+
+---
+
+### ⭐ If you like this project, give it a star on GitHub ⭐
